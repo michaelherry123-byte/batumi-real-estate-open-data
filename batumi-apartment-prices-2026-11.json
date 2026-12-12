@@ -206,6 +206,17 @@
    "completion_moved_since_2026_11_15": null
   },
   {
+   "project": "Accent",
+   "slug": "accent",
+   "announced_completion": "Q4 2025",
+   "page": "https://batumibuyrent.com/guide/projects/accent/",
+   "korter_checked": "2026-12-12",
+   "fully_delivered": true,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
    "project": "A.Sector Megobroba",
    "slug": "a-sector-megobroba",
    "announced_completion": "Q4 2025",
@@ -441,7 +452,7 @@
    "slug": "ambassadori-island",
    "announced_completion": "February 2029",
    "page": "https://batumibuyrent.com/guide/projects/ambassadori-island/",
-   "korter_checked": null,
+   "korter_checked": "2026-12-12",
    "fully_delivered": false,
    "buildings_delivered": null,
    "buildings_total": null,
