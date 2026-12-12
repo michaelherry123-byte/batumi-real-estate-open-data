@@ -195,6 +195,28 @@
  },
  "project_completions": [
   {
+   "project": "Dar Tower",
+   "slug": "dar-tower",
+   "announced_completion": "2019",
+   "page": "https://batumibuyrent.com/guide/projects/dar-tower/",
+   "korter_checked": "2026-12-12",
+   "fully_delivered": true,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Intourist Residence",
+   "slug": "intourist-residence",
+   "announced_completion": "2023",
+   "page": "https://batumibuyrent.com/guide/projects/intourist-residence/",
+   "korter_checked": "2026-12-12",
+   "fully_delivered": true,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
    "project": "Bristol Kvariati",
    "slug": "bristol-kvariati",
    "announced_completion": "2024",
@@ -254,6 +276,17 @@
    "slug": "bluesky-tower",
    "announced_completion": "2025",
    "page": "https://batumibuyrent.com/guide/projects/bluesky-tower/",
+   "korter_checked": "2026-12-12",
+   "fully_delivered": true,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Arcon Batumi Residence",
+   "slug": "arcon",
+   "announced_completion": "2025",
+   "page": "https://batumibuyrent.com/guide/projects/arcon/",
    "korter_checked": "2026-12-12",
    "fully_delivered": true,
    "buildings_delivered": null,
@@ -342,6 +375,17 @@
    "slug": "sea-zone",
    "announced_completion": "Q4 2026",
    "page": "https://batumibuyrent.com/guide/projects/sea-zone/",
+   "korter_checked": "2026-12-12",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Vertikal",
+   "slug": "vertikal",
+   "announced_completion": "Q4 2026",
+   "page": "https://batumibuyrent.com/guide/projects/vertikal/",
    "korter_checked": "2026-12-12",
    "fully_delivered": false,
    "buildings_delivered": null,
@@ -503,6 +547,28 @@
    "completion_moved_since_2026_11_15": null
   },
   {
+   "project": "One",
+   "slug": "one",
+   "announced_completion": "Q4 2027",
+   "page": "https://batumibuyrent.com/guide/projects/one/",
+   "korter_checked": "2026-12-12",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Graphic Residence",
+   "slug": "graphic-residence",
+   "announced_completion": "Q4 2027",
+   "page": "https://batumibuyrent.com/guide/projects/graphic-residence/",
+   "korter_checked": "2026-12-12",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
    "project": "Archi Ramada Batumi",
    "slug": "archi-ramada",
    "announced_completion": "Q4 2027",
@@ -541,6 +607,17 @@
    "announced_completion": "Q4 2028",
    "page": "https://batumibuyrent.com/guide/projects/mardi-aqua-park/",
    "korter_checked": "2026-12-07",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Next Address",
+   "slug": "next-address",
+   "announced_completion": "Q4 2028",
+   "page": "https://batumibuyrent.com/guide/projects/next-address/",
+   "korter_checked": "2026-12-12",
    "fully_delivered": false,
    "buildings_delivered": null,
    "buildings_total": null,
@@ -648,6 +725,21 @@
    "project": "Black Sea Line Residence",
    "status": "completed Q4 2025",
    "page": "https://batumibuyrent.com/guide/projects/black-sea-line/"
+  },
+  {
+   "project": "Arcon Batumi Residence",
+   "status": "completed 2025",
+   "page": "https://batumibuyrent.com/guide/projects/arcon/"
+  },
+  {
+   "project": "Intourist Residence",
+   "status": "completed 2023",
+   "page": "https://batumibuyrent.com/guide/projects/intourist-residence/"
+  },
+  {
+   "project": "Dar Tower",
+   "status": "completed 2019",
+   "page": "https://batumibuyrent.com/guide/projects/dar-tower/"
   },
   {
    "project": "Orbi City",
