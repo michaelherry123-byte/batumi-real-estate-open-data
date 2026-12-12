@@ -195,6 +195,17 @@
  },
  "project_completions": [
   {
+   "project": "Bristol Kvariati",
+   "slug": "bristol-kvariati",
+   "announced_completion": "2024",
+   "page": "https://batumibuyrent.com/guide/projects/bristol-kvariati/",
+   "korter_checked": "2026-12-12",
+   "fully_delivered": true,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
    "project": "Next Downtown",
    "slug": "next-downtown",
    "announced_completion": "Q4 2025",
@@ -221,6 +232,17 @@
    "slug": "a-sector-megobroba",
    "announced_completion": "Q4 2025",
    "page": "https://batumibuyrent.com/guide/projects/a-sector-megobroba/",
+   "korter_checked": "2026-12-12",
+   "fully_delivered": true,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "BlueSky Tower",
+   "slug": "bluesky-tower",
+   "announced_completion": "2025",
+   "page": "https://batumibuyrent.com/guide/projects/bluesky-tower/",
    "korter_checked": "2026-12-12",
    "fully_delivered": true,
    "buildings_delivered": null,
@@ -448,6 +470,17 @@
    "completion_moved_since_2026_11_15": null
   },
   {
+   "project": "Azure Tower",
+   "slug": "azure-tower",
+   "announced_completion": "Q4 2027",
+   "page": "https://batumibuyrent.com/guide/projects/azure-tower/",
+   "korter_checked": "2026-12-12",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
    "project": "Archi Ramada Batumi",
    "slug": "archi-ramada",
    "announced_completion": "Q4 2027",
@@ -562,6 +595,16 @@
    "project": "A.Sector Megobroba",
    "status": "completed Q4 2025",
    "page": "https://batumibuyrent.com/guide/projects/a-sector-megobroba/"
+  },
+  {
+   "project": "BlueSky Tower",
+   "status": "completed 2025",
+   "page": "https://batumibuyrent.com/guide/projects/bluesky-tower/"
+  },
+  {
+   "project": "Bristol Kvariati",
+   "status": "completed 2024",
+   "page": "https://batumibuyrent.com/guide/projects/bristol-kvariati/"
   },
   {
    "project": "Orbi City",
