@@ -294,6 +294,17 @@
    "completion_moved_since_2026_11_15": null
   },
   {
+   "project": "Sea Zone",
+   "slug": "sea-zone",
+   "announced_completion": "Q4 2026",
+   "page": "https://batumibuyrent.com/guide/projects/sea-zone/",
+   "korter_checked": "2026-12-12",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
    "project": "Ikon",
    "slug": "ikon",
    "announced_completion": "Q1 2027",
@@ -408,6 +419,28 @@
    "slug": "next-gardens",
    "announced_completion": "Q4 2027",
    "page": "https://batumibuyrent.com/guide/projects/next-gardens/",
+   "korter_checked": "2026-12-12",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Cube",
+   "slug": "cube",
+   "announced_completion": "Q4 2027",
+   "page": "https://batumibuyrent.com/guide/projects/cube/",
+   "korter_checked": "2026-12-12",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Monogram (first building)",
+   "slug": "monogram",
+   "announced_completion": "Q4 2027",
+   "page": "https://batumibuyrent.com/guide/projects/monogram/",
    "korter_checked": "2026-12-12",
    "fully_delivered": false,
    "buildings_delivered": null,
