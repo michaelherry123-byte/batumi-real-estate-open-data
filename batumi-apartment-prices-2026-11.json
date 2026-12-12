@@ -1,0 +1,543 @@
+{
+ "title": "Batumi apartment prices by area, 2026",
+ "publisher": "BatumiBuyRent",
+ "url": "https://batumibuyrent.com/guide/batumi-in-numbers/",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "BatumiBuyRent.com, from Galt & Taggart data",
+ "updated": "2026-12-02",
+ "city_average_usd_per_m2_aug_2026": 1986,
+ "city_gross_rental_yield_pct_2026": 7.1,
+ "apartments_sold_jan_aug_2026": 10883,
+ "sources": [
+  {
+   "title": "Galt & Taggart via InternationalInvestment — average price and sales by area, January–August 2026 (9 Nov 2026)",
+   "url": "https://internationalinvestment.biz/en/real-estate/9076-batumi-apartment-sales-2026-galt-taggart.html"
+  },
+  {
+   "title": "Galt & Taggart via InternationalInvestment — prices by location, August 2026",
+   "url": "https://internationalinvestment.biz/en/business/9099-batumi-real-estate-trends-prices-and-sales-by-district.html"
+  },
+  {
+   "title": "Galt & Taggart via InternationalInvestment — sales by district and change on 2025, January–August 2026 (7 Nov 2026)",
+   "url": "https://internationalinvestment.biz/en/business/9064-batumi-real-estate-market-sales-growth-galt-taggart.html"
+  },
+  {
+   "title": "Galt & Taggart — Batumi Residential Real Estate, 2Q26: rents by district (14 Aug 2026)",
+   "url": "https://ramad.bog.ge/s3/galt/files/da2d050e-50b2-454b-ac22-ddab96bfc3a3.pdf"
+  }
+ ],
+ "areas": [
+  {
+   "area": "Old Batumi",
+   "area_id": "old",
+   "avg_price_usd_per_m2_aug_2026": 3224,
+   "range_low_usd_per_m2": 1890,
+   "range_high_usd_per_m2": 5150,
+   "apartments_sold_jan_aug_2026": 839,
+   "sales_change_pct_vs_jan_aug_2025": -15.5,
+   "long_term_rent_usd_per_m2_month_q2_2026": 11.9,
+   "area_page": "https://batumibuyrent.com/guide/areas/old-batumi/"
+  },
+  {
+   "area": "Gonio-Kvariati",
+   "area_id": "gonio",
+   "avg_price_usd_per_m2_aug_2026": 2657,
+   "range_low_usd_per_m2": 1770,
+   "range_high_usd_per_m2": 5500,
+   "apartments_sold_jan_aug_2026": 196,
+   "sales_change_pct_vs_jan_aug_2025": -10.9,
+   "long_term_rent_usd_per_m2_month_q2_2026": null,
+   "area_page": "https://batumibuyrent.com/guide/areas/gonio-kvariati/"
+  },
+  {
+   "area": "Alley of Heroes",
+   "area_id": "heroes",
+   "avg_price_usd_per_m2_aug_2026": 2255,
+   "range_low_usd_per_m2": 1400,
+   "range_high_usd_per_m2": 3325,
+   "apartments_sold_jan_aug_2026": 2485,
+   "sales_change_pct_vs_jan_aug_2025": 0.8,
+   "long_term_rent_usd_per_m2_month_q2_2026": null,
+   "area_page": "https://batumibuyrent.com/guide/areas/alley-of-heroes/"
+  },
+  {
+   "area": "Makhinjauri",
+   "area_id": "makhinjauri",
+   "avg_price_usd_per_m2_aug_2026": 1998,
+   "range_low_usd_per_m2": null,
+   "range_high_usd_per_m2": null,
+   "apartments_sold_jan_aug_2026": 779,
+   "sales_change_pct_vs_jan_aug_2025": 38.1,
+   "long_term_rent_usd_per_m2_month_q2_2026": null,
+   "area_page": "https://batumibuyrent.com/guide/areas/makhinjauri/"
+  },
+  {
+   "area": "New Boulevard",
+   "area_id": "newblvd",
+   "avg_price_usd_per_m2_aug_2026": 1798,
+   "range_low_usd_per_m2": 1200,
+   "range_high_usd_per_m2": 2570,
+   "apartments_sold_jan_aug_2026": 4417,
+   "sales_change_pct_vs_jan_aug_2025": 8.7,
+   "long_term_rent_usd_per_m2_month_q2_2026": 12.3,
+   "area_page": "https://batumibuyrent.com/guide/areas/new-boulevard/"
+  },
+  {
+   "area": "Inner districts",
+   "area_id": "inner",
+   "avg_price_usd_per_m2_aug_2026": 1749,
+   "range_low_usd_per_m2": null,
+   "range_high_usd_per_m2": null,
+   "apartments_sold_jan_aug_2026": 1138,
+   "sales_change_pct_vs_jan_aug_2025": -1.8,
+   "long_term_rent_usd_per_m2_month_q2_2026": 10.6,
+   "area_page": null
+  },
+  {
+   "area": "Periphery",
+   "area_id": "periphery",
+   "avg_price_usd_per_m2_aug_2026": 1735,
+   "range_low_usd_per_m2": null,
+   "range_high_usd_per_m2": null,
+   "apartments_sold_jan_aug_2026": 1029,
+   "sales_change_pct_vs_jan_aug_2025": -1.5,
+   "long_term_rent_usd_per_m2_month_q2_2026": 10.6,
+   "area_page": null
+  }
+ ],
+ "barometer": {
+  "reading_date": "2026-12-02",
+  "population_batumi_estimate": {
+   "value": 246300,
+   "date": "2026-01-01",
+   "source": {
+    "title": "Geostat — Batumi municipality, regional statistics (population on 1 January 2026)",
+    "url": "https://regions.geostat.ge/regions/adjara/batumi.php?lang=en"
+   }
+  },
+  "population_batumi_census_2024": {
+   "value": 235668,
+   "date": "2024-11-14",
+   "source": {
+    "title": "Geostat — 2024 Population and Housing Census: population by self-governed units",
+    "url": "https://geostat.ge/media/78288/01-population-by-self-governed-units-settlement-type-and-sex.xlsx"
+   }
+  },
+  "annual_inflation_georgia_pct": {
+   "value": 5.9,
+   "core_pct": 3.9,
+   "period": "2026-11",
+   "published": "2026-12-03",
+   "source": {
+    "title": "Geostat — Inflation Rate in Georgia, November 2026 (3 Dec 2026)",
+    "url": "https://www.geostat.ge/en/single-news/3918"
+   }
+  },
+  "usd_gel_official_rate": {
+   "value": 2.5904,
+   "date": "2026-12-02",
+   "previous_year": {
+    "value": 2.6991,
+    "date": "2025-12-12"
+   },
+   "source": {
+    "title": "National Bank of Georgia — official exchange rates (read 2 Dec 2026)",
+    "url": "https://nbg.gov.ge/en/monetary-policy/currency"
+   }
+  }
+ },
+ "utility_tariffs": {
+  "electricity_tetri_per_kwh_incl_vat": {
+   "up_to_101_kwh": 19.731,
+   "101_to_301_kwh": 23.707,
+   "above_301_kwh": 28.227,
+   "supplier": "EP Georgia Supply",
+   "period": "2026-07-01/2027-01-01"
+  },
+  "water_gel_incl_vat": {
+   "per_m3_metered": 0.518,
+   "per_person_month_unmetered": 2.626,
+   "supplier": "Batumi Water",
+   "period": "2024-01-01/2027-01-01"
+  },
+  "gas_tetri_per_m3_incl_vat": {
+   "value": 56.928,
+   "supplier": "SOCAR Georgia Gas",
+   "note": "GNERC is due to set consumption-based gas tariffs in December 2026"
+  },
+  "read": "2026-12-02",
+  "sources": [
+   {
+    "title": "EP Georgia Supply — household electricity tariffs (read 2 Dec 2026)",
+    "url": "https://epgeorgiasupply.ge/household-customers-population/"
+   },
+   {
+    "title": "GNERC — EP Georgia Supply consumer tariffs, 1 July 2026 – 1 January 2027",
+    "url": "https://gnerc.org/ge/tariffs/tariffs2/ep-georgia-supply/200"
+   },
+   {
+    "title": "GNERC — Batumi Water consumer tariffs, 2024–2026",
+    "url": "https://gnerc.org/ge/tariffs/tariffs2/shps-batumistskali/21461"
+   },
+   {
+    "title": "GNERC — water supply tariffs, resolution of 28 December 2023 (Matsne)",
+    "url": "https://matsne.gov.ge/ka/document/view/6047228"
+   },
+   {
+    "title": "GNERC — SOCAR Georgia Gas consumer tariff",
+    "url": "https://gnerc.org/ge/tariffs/tariffs2/shps-sokar-djordjia-gazi/21433"
+   },
+   {
+    "title": "JAMnews — gas tariffs to change, new rates due in December (2026)",
+    "url": "https://jam-news.net/gas-tariffs-in-georgia-set-to-change-with-new-rates-due-in-december/"
+   }
+  ]
+ },
+ "project_completions": [
+  {
+   "project": "Next Downtown",
+   "slug": "next-downtown",
+   "announced_completion": "Q4 2025",
+   "page": "https://batumibuyrent.com/guide/projects/next-downtown/",
+   "korter_checked": "2026-12-07",
+   "fully_delivered": true,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "A.Sector Megobroba",
+   "slug": "a-sector-megobroba",
+   "announced_completion": "Q4 2025",
+   "page": "https://batumibuyrent.com/guide/projects/a-sector-megobroba/",
+   "korter_checked": "2026-12-12",
+   "fully_delivered": true,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Admiral Residence",
+   "slug": "admiral-residence",
+   "announced_completion": "Q4 2026",
+   "page": "https://batumibuyrent.com/guide/projects/admiral-residence/",
+   "korter_checked": "2026-12-11",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Argo Family",
+   "slug": "argo-family",
+   "announced_completion": "Q4 2026",
+   "page": "https://batumibuyrent.com/guide/projects/argo-family/",
+   "korter_checked": "2026-12-11",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Calligraphy Towers",
+   "slug": "calligraphy-towers",
+   "announced_completion": "Q4 2026",
+   "page": "https://batumibuyrent.com/guide/projects/calligraphy-towers/",
+   "korter_checked": "2026-12-07",
+   "fully_delivered": true,
+   "buildings_delivered": 3,
+   "buildings_total": 3,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Sea Hills",
+   "slug": "sea-hills",
+   "announced_completion": "Q4 2026",
+   "page": "https://batumibuyrent.com/guide/projects/sea-hills/",
+   "korter_checked": "2026-12-12",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Wyndham Residence Batumi",
+   "slug": "wyndham-residence",
+   "announced_completion": "Q4 2026",
+   "page": "https://batumibuyrent.com/guide/projects/wyndham-residence/",
+   "korter_checked": "2026-12-07",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Ikon",
+   "slug": "ikon",
+   "announced_completion": "Q1 2027",
+   "page": "https://batumibuyrent.com/guide/projects/ikon/",
+   "korter_checked": "2026-12-12",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Real Palace Green",
+   "slug": "real-palace-green",
+   "announced_completion": "Q1 2027",
+   "page": "https://batumibuyrent.com/guide/projects/real-palace-green/",
+   "korter_checked": "2026-12-07",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Batumi View (next building)",
+   "slug": "batumi-view",
+   "announced_completion": "Q2 2027",
+   "page": "https://batumibuyrent.com/guide/projects/batumi-view/",
+   "korter_checked": "2026-12-07",
+   "fully_delivered": false,
+   "buildings_delivered": 3,
+   "buildings_total": 4,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Next Collection",
+   "slug": "next-collection",
+   "announced_completion": "Q2 2027",
+   "page": "https://batumibuyrent.com/guide/projects/next-collection/",
+   "korter_checked": "2026-12-07",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Radisson Residences",
+   "slug": "radisson-residences",
+   "announced_completion": "Q2 2027",
+   "page": "https://batumibuyrent.com/guide/projects/radisson-residences/",
+   "korter_checked": "2026-12-07",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Orbi City (next building)",
+   "slug": "orbi-city",
+   "announced_completion": "Q4 2027",
+   "page": "https://batumibuyrent.com/guide/projects/orbi-city/",
+   "korter_checked": "2026-12-07",
+   "fully_delivered": false,
+   "buildings_delivered": 4,
+   "buildings_total": 5,
+   "completion_moved_since_2026_11_15": "Q4 2026"
+  },
+  {
+   "project": "SkyLux Batumi Residence",
+   "slug": "skylux-residence",
+   "announced_completion": "Q4 2027",
+   "page": "https://batumibuyrent.com/guide/projects/skylux-residence/",
+   "korter_checked": "2026-12-12",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Oval",
+   "slug": "oval",
+   "announced_completion": "Q4 2027",
+   "page": "https://batumibuyrent.com/guide/projects/oval/",
+   "korter_checked": "2026-12-07",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Pontus Rotana Resort & Spa",
+   "slug": "pontus-rotana",
+   "announced_completion": "Q4 2027",
+   "page": "https://batumibuyrent.com/guide/projects/pontus-rotana/",
+   "korter_checked": "2026-12-07",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Archi Ramada Batumi",
+   "slug": "archi-ramada",
+   "announced_completion": "Q4 2027",
+   "page": "https://batumibuyrent.com/guide/projects/archi-ramada/",
+   "korter_checked": "2026-12-07",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Royal Court",
+   "slug": "royal-court",
+   "announced_completion": "Q4 2028",
+   "page": "https://batumibuyrent.com/guide/projects/royal-court/",
+   "korter_checked": "2026-12-07",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Portofino",
+   "slug": "portofino",
+   "announced_completion": "Q4 2028",
+   "page": "https://batumibuyrent.com/guide/projects/portofino/",
+   "korter_checked": "2026-12-07",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Mardi Aqua Park by Mercure (first building)",
+   "slug": "mardi-aqua-park",
+   "announced_completion": "Q4 2028",
+   "page": "https://batumibuyrent.com/guide/projects/mardi-aqua-park/",
+   "korter_checked": "2026-12-07",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Alliance Centropolis",
+   "slug": "alliance-centropolis",
+   "announced_completion": "2028–2029",
+   "page": "https://batumibuyrent.com/guide/projects/alliance-centropolis/",
+   "korter_checked": "2026-12-07",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Sport City",
+   "slug": "sport-city",
+   "announced_completion": "Q3 2029",
+   "page": "https://batumibuyrent.com/guide/projects/sport-city/",
+   "korter_checked": "2026-12-12",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Ambassadori Island (First Tower)",
+   "slug": "ambassadori-island",
+   "announced_completion": "February 2029",
+   "page": "https://batumibuyrent.com/guide/projects/ambassadori-island/",
+   "korter_checked": null,
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Silk Towers (first tower)",
+   "slug": "silk-towers",
+   "announced_completion": "2029",
+   "page": "https://batumibuyrent.com/guide/projects/silk-towers/",
+   "korter_checked": "2026-12-11",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Nao",
+   "slug": "nao",
+   "announced_completion": "Q1 2031",
+   "page": "https://batumibuyrent.com/guide/projects/nao/",
+   "korter_checked": "2026-12-12",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  }
+ ],
+ "buildings_delivered": [
+  {
+   "project": "Next Downtown",
+   "status": "completed Q4 2025",
+   "page": "https://batumibuyrent.com/guide/projects/next-downtown/"
+  },
+  {
+   "project": "Orbi City",
+   "buildings_delivered": [
+    {
+     "block": "A",
+     "completed": null
+    },
+    {
+     "block": "C",
+     "completed": null
+    },
+    {
+     "block": "D",
+     "completed": 2024
+    },
+    {
+     "block": "D2",
+     "completed": 2024
+    }
+   ],
+   "next_block": "C2",
+   "next_announced": "Q4 2027",
+   "page": "https://batumibuyrent.com/guide/projects/orbi-city/"
+  },
+  {
+   "project": "Calligraphy Towers",
+   "buildings_delivered": [
+    {
+     "block": "B",
+     "completed": 2023
+    },
+    {
+     "block": "A",
+     "completed": "Q4 2024"
+    },
+    {
+     "block": "C",
+     "completed": "Q4 2026"
+    }
+   ],
+   "status": "all buildings completed (last Q4 2026)",
+   "page": "https://batumibuyrent.com/guide/projects/calligraphy-towers/"
+  },
+  {
+   "project": "Batumi View",
+   "buildings_delivered": [
+    {
+     "block": "A",
+     "completed": 2023
+    },
+    {
+     "block": "B",
+     "completed": 2023
+    },
+    {
+     "block": "C",
+     "completed": 2023
+    }
+   ],
+   "next_block": "D",
+   "next_announced": "Q2 2027",
+   "page": "https://batumibuyrent.com/guide/projects/batumi-view/"
+  }
+ ]
+}
