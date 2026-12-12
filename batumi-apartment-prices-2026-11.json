@@ -239,10 +239,32 @@
    "completion_moved_since_2026_11_15": null
   },
   {
+   "project": "Black Sea Line Residence",
+   "slug": "black-sea-line",
+   "announced_completion": "Q4 2025",
+   "page": "https://batumibuyrent.com/guide/projects/black-sea-line/",
+   "korter_checked": "2026-12-12",
+   "fully_delivered": true,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
    "project": "BlueSky Tower",
    "slug": "bluesky-tower",
    "announced_completion": "2025",
    "page": "https://batumibuyrent.com/guide/projects/bluesky-tower/",
+   "korter_checked": "2026-12-12",
+   "fully_delivered": true,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Travel Inn",
+   "slug": "travel-inn",
+   "announced_completion": "Q3 2026",
+   "page": "https://batumibuyrent.com/guide/projects/travel-inn/",
    "korter_checked": "2026-12-12",
    "fully_delivered": true,
    "buildings_delivered": null,
@@ -547,6 +569,17 @@
    "completion_moved_since_2026_11_15": null
   },
   {
+   "project": "Litz Anchor",
+   "slug": "litz-anchor",
+   "announced_completion": "Q3 2029",
+   "page": "https://batumibuyrent.com/guide/projects/litz-anchor/",
+   "korter_checked": "2026-12-12",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
    "project": "Ambassadori Island (First Tower)",
    "slug": "ambassadori-island",
    "announced_completion": "February 2029",
@@ -605,6 +638,16 @@
    "project": "Bristol Kvariati",
    "status": "completed 2024",
    "page": "https://batumibuyrent.com/guide/projects/bristol-kvariati/"
+  },
+  {
+   "project": "Travel Inn",
+   "status": "completed Q3 2026",
+   "page": "https://batumibuyrent.com/guide/projects/travel-inn/"
+  },
+  {
+   "project": "Black Sea Line Residence",
+   "status": "completed Q4 2025",
+   "page": "https://batumibuyrent.com/guide/projects/black-sea-line/"
   },
   {
    "project": "Orbi City",
