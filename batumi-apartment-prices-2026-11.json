@@ -283,6 +283,17 @@
    "completion_moved_since_2026_11_15": null
   },
   {
+   "project": "OG Residence",
+   "slug": "og-residence",
+   "announced_completion": "Q4 2026",
+   "page": "https://batumibuyrent.com/guide/projects/og-residence/",
+   "korter_checked": "2026-12-12",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
    "project": "Ikon",
    "slug": "ikon",
    "announced_completion": "Q1 2027",
@@ -302,6 +313,17 @@
    "fully_delivered": false,
    "buildings_delivered": null,
    "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Green Side Gonio (next building)",
+   "slug": "green-side-gonio",
+   "announced_completion": "Q1 2027",
+   "page": "https://batumibuyrent.com/guide/projects/green-side-gonio/",
+   "korter_checked": "2026-12-12",
+   "fully_delivered": false,
+   "buildings_delivered": 1,
+   "buildings_total": 2,
    "completion_moved_since_2026_11_15": null
   },
   {
@@ -376,6 +398,17 @@
    "announced_completion": "Q4 2027",
    "page": "https://batumibuyrent.com/guide/projects/pontus-rotana/",
    "korter_checked": "2026-12-07",
+   "fully_delivered": false,
+   "buildings_delivered": null,
+   "buildings_total": null,
+   "completion_moved_since_2026_11_15": null
+  },
+  {
+   "project": "Next Gardens",
+   "slug": "next-gardens",
+   "announced_completion": "Q4 2027",
+   "page": "https://batumibuyrent.com/guide/projects/next-gardens/",
+   "korter_checked": "2026-12-12",
    "fully_delivered": false,
    "buildings_delivered": null,
    "buildings_total": null,
@@ -488,6 +521,16 @@
    "page": "https://batumibuyrent.com/guide/projects/next-downtown/"
   },
   {
+   "project": "Accent",
+   "status": "completed Q4 2025",
+   "page": "https://batumibuyrent.com/guide/projects/accent/"
+  },
+  {
+   "project": "A.Sector Megobroba",
+   "status": "completed Q4 2025",
+   "page": "https://batumibuyrent.com/guide/projects/a-sector-megobroba/"
+  },
+  {
    "project": "Orbi City",
    "buildings_delivered": [
     {
@@ -549,6 +592,18 @@
    "next_block": "D",
    "next_announced": "Q2 2027",
    "page": "https://batumibuyrent.com/guide/projects/batumi-view/"
+  },
+  {
+   "project": "Green Side Gonio",
+   "buildings_delivered": [
+    {
+     "block": "A",
+     "completed": 2023
+    }
+   ],
+   "next_block": "B",
+   "next_announced": "Q1 2027",
+   "page": "https://batumibuyrent.com/guide/projects/green-side-gonio/"
   }
  ]
 }
