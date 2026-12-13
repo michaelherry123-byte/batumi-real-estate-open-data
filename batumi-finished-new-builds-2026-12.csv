@@ -1,15 +1,15 @@
-project,area,status,completed,buildings_delivered,buildings_total,from_usd_per_m2,apartments_available,sold_as,developer_instalment_plan,korter_url,korter_updated
-Dar Tower,Alley of Heroes,fully delivered,2019,,,1300,87,black frame; furnished,yes,https://korter.ge/en/dar-tower-batumi,2026-07-01
-Intourist Residence,New Boulevard,fully delivered,2023,,,,55,black frame; white frame,yes,https://korter.ge/en/intourist-residence-batumi,2026-11-30
-Bristol Kvariati,Gonio-Kvariati,fully delivered,2024,,,2500,21,black frame; green frame; finished,yes,https://korter.ge/en/bristol-kvariati,2026-11-10
-Next Downtown,Old Batumi,fully delivered,Q4 2025,,,5400,3,white frame; finished,yes,https://korter.ge/en/next-downtown-batumi,2026-11-05
-Accent,Alley of Heroes,fully delivered,Q4 2025,,,1550,2,white frame; green frame; finished,yes,https://korter.ge/en/accent-batumi,2026-12-12
-A.Sector Megobroba,Makhinjauri,fully delivered,Q4 2025,,,1700,7,white frame,yes,https://korter.ge/en/a-sector-megobroba-batumi,2026-11-24
-Black Sea Line Residence,Gonio-Kvariati,fully delivered,Q4 2025,,,1000,26,black frame; white frame; furnished,no,https://korter.ge/en/black-sea-line-residence-gonio,2026-10-22
-BlueSky Tower,New Boulevard,fully delivered,2025,,,1875,99,white frame; furnished,yes,https://korter.ge/en/bluesky-tower-batumi,2026-11-27
-Arcon Batumi Residence,New Boulevard,fully delivered,2025,,,1900,9,white frame; finished,no,https://korter.ge/en/arcon-batumi-residence-batumi,2026-12-07
-Travel Inn,Gonio-Kvariati,fully delivered,Q3 2026,,,1350,15,green frame,yes,https://korter.ge/en/travel-inn-gonio,2026-11-25
-Calligraphy Towers,Alley of Heroes,fully delivered,Q4 2026,3,3,,,black frame; white frame,yes,https://korter.ge/en/calligraphy-towers-batumi,2026-12-07
-Green Side Gonio,Gonio-Kvariati,partly delivered,,1,2,3000,55,furnished,yes,https://korter.ge/en/green-side-gonio,2026-12-01
-Batumi View,New Boulevard,partly delivered,,3,4,2205,94,finished; furnished,yes,https://korter.ge/en/batumi-view-batumi,2026-08-04
-Orbi City,New Boulevard,partly delivered,,4,5,,,furnished,no,https://korter.ge/en/orbi-city-batumi,2026-12-07
+project,area,status,completed,buildings_delivered,buildings_total,from_usd_per_m2,apartments_available,sold_as,developer_instalment_plan,korter_url,korter_updated,usd_per_m2_12_months_earlier,change_12_months_pct
+Dar Tower,Alley of Heroes,fully delivered,2019,,,1300,87,black frame; furnished,yes,https://korter.ge/en/dar-tower-batumi,2026-07-01,1700,-23.5
+Intourist Residence,New Boulevard,fully delivered,2023,,,,55,black frame; white frame,yes,https://korter.ge/en/intourist-residence-batumi,2026-11-30,,
+Bristol Kvariati,Gonio-Kvariati,fully delivered,2024,,,2500,21,black frame; green frame; finished,yes,https://korter.ge/en/bristol-kvariati,2026-11-10,1900,31.6
+Next Downtown,Old Batumi,fully delivered,Q4 2025,,,5400,3,white frame; finished,yes,https://korter.ge/en/next-downtown-batumi,2026-11-05,4050,33.3
+Accent,Alley of Heroes,fully delivered,Q4 2025,,,1550,2,white frame; green frame; finished,yes,https://korter.ge/en/accent-batumi,2026-12-12,1350,14.8
+A.Sector Megobroba,Makhinjauri,fully delivered,Q4 2025,,,1700,7,white frame,yes,https://korter.ge/en/a-sector-megobroba-batumi,2026-11-24,1220,39.3
+Black Sea Line Residence,Gonio-Kvariati,fully delivered,Q4 2025,,,1000,26,black frame; white frame; furnished,no,https://korter.ge/en/black-sea-line-residence-gonio,2026-10-22,1000,0.0
+BlueSky Tower,New Boulevard,fully delivered,2025,,,1875,99,white frame; furnished,yes,https://korter.ge/en/bluesky-tower-batumi,2026-11-27,1675,11.9
+Arcon Batumi Residence,New Boulevard,fully delivered,2025,,,1900,9,white frame; finished,no,https://korter.ge/en/arcon-batumi-residence-batumi,2026-12-07,1800,5.6
+Travel Inn,Gonio-Kvariati,fully delivered,Q3 2026,,,1350,15,green frame,yes,https://korter.ge/en/travel-inn-gonio,2026-11-25,1350,0.0
+Calligraphy Towers,Alley of Heroes,fully delivered,Q4 2026,3,3,,,black frame; white frame,yes,https://korter.ge/en/calligraphy-towers-batumi,2026-12-07,,
+Green Side Gonio,Gonio-Kvariati,partly delivered,,1,2,3000,55,furnished,yes,https://korter.ge/en/green-side-gonio,2026-12-01,2400,25.0
+Batumi View,New Boulevard,partly delivered,,3,4,2205,94,finished; furnished,yes,https://korter.ge/en/batumi-view-batumi,2026-08-04,2300,-4.1
+Orbi City,New Boulevard,partly delivered,,4,5,,,furnished,no,https://korter.ge/en/orbi-city-batumi,2026-12-07,,
