@@ -1,0 +1,120 @@
+month,area,index,base_month,projects_compared
+2025-04,Old Batumi,100.0,2025-04,2
+2025-05,Old Batumi,103.1,2025-04,2
+2025-06,Old Batumi,103.1,2025-04,2
+2025-07,Old Batumi,104.5,2025-04,2
+2025-08,Old Batumi,107.9,2025-04,3
+2025-09,Old Batumi,107.9,2025-04,3
+2025-10,Old Batumi,107.6,2025-04,3
+2025-11,Old Batumi,100.6,2025-04,3
+2025-12,Old Batumi,100.6,2025-04,3
+2026-01,Old Batumi,101.3,2025-04,3
+2026-02,Old Batumi,101.9,2025-04,3
+2026-03,Old Batumi,102.5,2025-04,3
+2026-04,Old Batumi,99.3,2025-04,3
+2026-05,Old Batumi,110.0,2025-04,3
+2026-06,Old Batumi,112.2,2025-04,3
+2026-07,Old Batumi,114.6,2025-04,3
+2026-08,Old Batumi,114.6,2025-04,3
+2026-09,Old Batumi,116.0,2025-04,3
+2026-10,Old Batumi,116.0,2025-04,3
+2026-11,Old Batumi,116.0,2025-04,3
+2026-12,Old Batumi,116.0,2025-04,3
+2024-12,New Boulevard,100.0,2024-12,7
+2025-01,New Boulevard,99.8,2024-12,7
+2025-02,New Boulevard,102.5,2024-12,7
+2025-03,New Boulevard,103.6,2024-12,7
+2025-04,New Boulevard,107.0,2024-12,7
+2025-05,New Boulevard,108.6,2024-12,7
+2025-06,New Boulevard,109.6,2024-12,7
+2025-07,New Boulevard,113.4,2024-12,7
+2025-08,New Boulevard,118.7,2024-12,7
+2025-09,New Boulevard,120.1,2024-12,7
+2025-10,New Boulevard,120.7,2024-12,7
+2025-11,New Boulevard,123.6,2024-12,7
+2025-12,New Boulevard,126.5,2024-12,7
+2026-01,New Boulevard,127.0,2024-12,7
+2026-02,New Boulevard,134.6,2024-12,8
+2026-03,New Boulevard,133.2,2024-12,9
+2026-04,New Boulevard,133.2,2024-12,9
+2026-05,New Boulevard,133.2,2024-12,9
+2026-06,New Boulevard,136.2,2024-12,10
+2026-07,New Boulevard,136.2,2024-12,10
+2026-08,New Boulevard,138.0,2024-12,10
+2026-09,New Boulevard,137.3,2024-12,10
+2026-10,New Boulevard,138.9,2024-12,11
+2026-11,New Boulevard,138.1,2024-12,11
+2026-12,New Boulevard,138.1,2024-12,11
+2025-02,Alley of Heroes,100.0,2025-02,2
+2025-03,Alley of Heroes,100.0,2025-02,3
+2025-04,Alley of Heroes,100.0,2025-02,3
+2025-05,Alley of Heroes,99.5,2025-02,3
+2025-06,Alley of Heroes,99.5,2025-02,3
+2025-07,Alley of Heroes,98.3,2025-02,3
+2025-08,Alley of Heroes,99.2,2025-02,3
+2025-09,Alley of Heroes,99.2,2025-02,3
+2025-10,Alley of Heroes,101.5,2025-02,3
+2025-11,Alley of Heroes,104.3,2025-02,3
+2025-12,Alley of Heroes,104.3,2025-02,3
+2026-01,Alley of Heroes,97.6,2025-02,3
+2026-02,Alley of Heroes,97.6,2025-02,3
+2026-03,Alley of Heroes,96.5,2025-02,3
+2026-04,Alley of Heroes,96.5,2025-02,3
+2026-05,Alley of Heroes,96.5,2025-02,3
+2026-06,Alley of Heroes,96.5,2025-02,3
+2026-07,Alley of Heroes,96.5,2025-02,3
+2026-08,Alley of Heroes,97.6,2025-02,3
+2026-09,Alley of Heroes,97.6,2025-02,3
+2026-10,Alley of Heroes,97.6,2025-02,3
+2026-11,Alley of Heroes,99.8,2025-02,3
+2026-12,Alley of Heroes,99.8,2025-02,3
+2024-12,Makhinjauri,100.0,2024-12,3
+2025-01,Makhinjauri,109.8,2024-12,3
+2025-02,Makhinjauri,109.8,2024-12,3
+2025-03,Makhinjauri,113.3,2024-12,3
+2025-04,Makhinjauri,113.3,2024-12,3
+2025-05,Makhinjauri,113.3,2024-12,3
+2025-06,Makhinjauri,113.3,2024-12,3
+2025-07,Makhinjauri,113.3,2024-12,3
+2025-08,Makhinjauri,112.0,2024-12,3
+2025-09,Makhinjauri,112.3,2024-12,3
+2025-10,Makhinjauri,119.1,2024-12,3
+2025-11,Makhinjauri,119.7,2024-12,3
+2025-12,Makhinjauri,119.7,2024-12,3
+2026-01,Makhinjauri,120.7,2024-12,3
+2026-02,Makhinjauri,119.7,2024-12,3
+2026-03,Makhinjauri,125.3,2024-12,3
+2026-04,Makhinjauri,133.2,2024-12,3
+2026-05,Makhinjauri,134.8,2024-12,3
+2026-06,Makhinjauri,137.5,2024-12,3
+2026-07,Makhinjauri,141.1,2024-12,3
+2026-08,Makhinjauri,145.8,2024-12,3
+2026-09,Makhinjauri,145.8,2024-12,3
+2026-10,Makhinjauri,140.0,2024-12,3
+2026-11,Makhinjauri,140.0,2024-12,3
+2026-12,Makhinjauri,140.0,2024-12,3
+2024-12,Gonio-Kvariati,100.0,2024-12,5
+2025-01,Gonio-Kvariati,103.3,2024-12,5
+2025-02,Gonio-Kvariati,101.1,2024-12,5
+2025-03,Gonio-Kvariati,103.0,2024-12,6
+2025-04,Gonio-Kvariati,100.4,2024-12,7
+2025-05,Gonio-Kvariati,98.7,2024-12,7
+2025-06,Gonio-Kvariati,99.7,2024-12,7
+2025-07,Gonio-Kvariati,100.0,2024-12,7
+2025-08,Gonio-Kvariati,100.7,2024-12,7
+2025-09,Gonio-Kvariati,99.3,2024-12,7
+2025-10,Gonio-Kvariati,101.5,2024-12,7
+2025-11,Gonio-Kvariati,102.1,2024-12,7
+2025-12,Gonio-Kvariati,103.3,2024-12,7
+2026-01,Gonio-Kvariati,106.0,2024-12,7
+2026-02,Gonio-Kvariati,107.7,2024-12,7
+2026-03,Gonio-Kvariati,108.9,2024-12,7
+2026-04,Gonio-Kvariati,109.1,2024-12,7
+2026-05,Gonio-Kvariati,114.6,2024-12,7
+2026-06,Gonio-Kvariati,113.8,2024-12,7
+2026-07,Gonio-Kvariati,114.4,2024-12,7
+2026-08,Gonio-Kvariati,119.8,2024-12,7
+2026-09,Gonio-Kvariati,115.8,2024-12,7
+2026-10,Gonio-Kvariati,120.2,2024-12,7
+2026-11,Gonio-Kvariati,120.2,2024-12,7
+2026-12,Gonio-Kvariati,120.2,2024-12,7
