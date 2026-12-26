@@ -20,7 +20,7 @@ Permanent identifier (all versions, on Zenodo): [10.5281/zenodo.25638028](https:
 | `batumi-apartment-prices-2026-11.json` | The same, plus city averages, rental yield, utility tariffs and project completions | Galt & Taggart, Korter, GNERC |
 | `batumi-construction-status-2026-12.csv` | Announced completion date of each new-build project we follow, buildings delivered | Korter (read December 2026) |
 | `batumi-finished-new-builds-2026-12.csv` | New-build projects with at least one building delivered: starting price per m², apartments the developer lists as available, finishing, instalment plan, 12-month change of the starting price per m² | Korter (read December 2026) |
-| `batumi-new-build-prices-2026-12.csv` | Developer starting price per m², cheapest apartment and announced completion of the new-build projects we follow in Old Batumi, New Boulevard, Alley of Heroes, Makhinjauri and Gonio-Kvariati; 12-month change of the starting price per m² where Korter's price history matches it (read 13 Dec 2026) | Korter (read December 2026) |
+| `batumi-new-build-prices-2026-12.csv` | Developer starting price per m², cheapest apartment and announced completion of the new-build projects we follow in Old Batumi, New Boulevard, Alley of Heroes, Makhinjauri and Gonio-Kvariati; 12-month change of the starting price per m² where Korter's price history matches it (read 13 Dec 2026); rank of each project among those with a published figure (`3 of 41`): lowest price per m², cheapest apartment, closest to the sea, longest instalment plan | Korter (read December 2026) |
 
 ## How the index is made
 
