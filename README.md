@@ -15,6 +15,7 @@ Permanent identifier (all versions, on Zenodo): [10.5281/zenodo.25638028](https:
 |---|---|---|
 | `batumi-new-build-price-index.csv` | New-build price index, one point per month from December 2024 (= 100) to December 2026, and the 12-month change by area | BatumiBuyRent calculation from Korter price histories (read 13 and 14 December 2026) |
 | `batumi-new-build-price-index-by-area.csv` | The index for each of the five areas, month by month, from the first month with at least two projects compared (that month = 100), with the number of projects compared | BatumiBuyRent calculation from Korter price histories (read 13 and 14 December 2026) |
+| `batumi-tbilisi-new-build-prices.csv` | Average price per m² on the new-build market in Batumi (turnkey) and Tbilisi (white frame), December 2024 to August 2026, with an index (December 2024 = 100). The finish differs: compare the changes, not the levels | Galt & Taggart |
 | `batumi-apartment-prices-2026-11.csv` | Average price per m² by area (August 2026), price range, sales January–August 2026, long-term rent per m² | Galt & Taggart |
 | `batumi-apartment-prices-2026-11.json` | The same, plus city averages, rental yield, utility tariffs and project completions | Galt & Taggart, Korter, GNERC |
 | `batumi-construction-status-2026-12.csv` | Announced completion date of each new-build project we follow, buildings delivered | Korter (read December 2026) |
